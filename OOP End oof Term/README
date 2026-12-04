@@ -1,0 +1,113 @@
+# University Course Registration System
+
+## Project Overview
+
+The **University Course Registration System** is a Java console-based application designed to manage university courses, students, teachers, and course registrations.
+
+The system allows users to create and manage academic records, register students for courses, track enrollments, calculate student GPA, and store information between application sessions.
+
+## Features
+
+- **Student Management** — add and view undergraduate and graduate students.
+- **Teacher Management** — add and view teachers.
+- **Course Management** — create and manage lectures and laboratory courses.
+- **Course Registration** — enroll students in available courses and cancel registrations.
+- **Schedule Validation** — prevent students from registering for courses with overlapping schedules.
+- **Capacity Control** — prevent registration when a course is full.
+- **Grade Management** — add grades and calculate student GPA.
+- **Search and Statistics** — search academic records and view system statistics.
+- **Data Persistence** — save and load information using text files.
+
+## Technologies Used
+
+- Java
+- Object-Oriented Programming (OOP)
+- Java Collections Framework
+- Java Stream API
+- File I/O (`Path`, `Files`)
+- Exception Handling
+- IntelliJ IDEA
+
+## Object-Oriented Programming Concepts
+
+The project demonstrates the following OOP principles:
+
+- **Encapsulation** — private fields, getters, validation, and controlled access to object data.
+- **Inheritance** — shared functionality is organized through class hierarchies.
+- **Polymorphism** — different student and course types are handled through common parent classes.
+- **Abstraction** — abstract classes and interfaces define common behavior.
+
+### Design Patterns and Other Concepts
+
+- **Factory Pattern** — `CourseFactory` creates different course types.
+- **Generic Repository** — `Repository<T>` provides reusable data management.
+- **Collections** — `List`, `Set`, and `Map` are used to organize and manage data.
+- **Stream API** — used for filtering, processing, and collecting data.
+- **Custom Exceptions** — `CourseFullException` and `TimetableClashException` handle specific registration errors.
+
+## Project Structure
+
+```text
+OOP End oof Term/
+│
+├── data/
+│   ├── teachers.txt
+│   ├── students.txt
+│   ├── courses.txt
+│   └── enrollments.txt
+│
+├── docs/
+│   └── UML_Diagram.png
+│
+├── presentation/
+│   └── OOP_Project_Presentation.pptx
+│
+├── src/
+│   ├── exceptions/
+│   ├── factory/
+│   ├── interfaces/
+│   ├── model/
+│   ├── repository/
+│   ├── service/
+│   ├── storage/
+│   └── ui/
+│
+└── README.md
+```
+
+## How to Run
+
+1. Install **JDK 11 or newer**.
+2. Clone or download this repository.
+3. Open the project in IntelliJ IDEA.
+4. Locate `src/ui/Main.java`.
+5. Run the `Main` class.
+6. Use the console menu to interact with the application.
+
+## Data Storage
+
+The application stores its data in text files located in the `data/` directory.
+
+The following files are used:
+
+- `teachers.txt` — teacher records.
+- `students.txt` — student records and grades.
+- `courses.txt` — course information.
+- `enrollments.txt` — student registration records.
+
+Data is loaded when the application starts and saved when the application exits. Users can also save data manually through the menu.
+
+## UML Class Diagram
+
+The UML class diagram is available here:
+
+`docs/UML_Diagram.png`
+
+## Authors
+
+- Team Member 1: Alen
+- Team Member 2: Andrew
+
+## Project Type
+
+Object-Oriented Programming — End-of-Term Project.
